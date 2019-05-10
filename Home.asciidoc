@@ -1,4 +1,4 @@
-Welcome to the Ara-android wiki! We are still developing the app and is not fully functional right now. But more is coming, expect Alphas this summer, Betas and Google Play release in the fall, and a RC and final release by 2020.
+Welcome to the Ara-android wiki! We are still developing the app and it is not fully functional right now. But more is coming, expect Alphas this summer, Betas and Google Play release in the fall, and a RC and final release by 2020.
 
 Thank you
 Andromeda Software
